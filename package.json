@@ -61,5 +61,8 @@
     "typescript": "^5.5.3",
     "vite": "^5.4.1",
     "vue-tsc": "^2.0.29"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3"
   }
 }
